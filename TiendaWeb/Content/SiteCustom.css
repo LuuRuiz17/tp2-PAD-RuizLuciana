@@ -1,0 +1,28 @@
+﻿html, body {
+    height: 100%;
+    margin: 0
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #222831!important;
+}
+
+.container.body-content {
+    flex: 1;
+}
+
+.navbar,
+.footer{
+    background-color: #76ABAE;
+}
+
+#imgLogo {
+    max-width:50px;
+}
+
+.GridViewHeader a {
+    text-decoration: none !important;
+    color: white; 
+}
